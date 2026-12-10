@@ -1,4 +1,4 @@
-# Marvin Torres
+# Marvin Torres Sequeira
 
 Diplomado en Programación de Aplicaciones Informáticas y estudiante del bachillerato en Ingeniería en Sistemas en la Universidad Nacional (UNA), Costa Rica. Desarrollo aplicaciones web full-stack con React, Node.js y PostgreSQL, con foco en modelado de datos e integración de sistemas.
 
