@@ -9,4 +9,4 @@
 
 **Contacto**
 
-[jafetose@gmail.com](mailto:jafetose@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marvin-torres-sequeira-3959363b2/)
+[jafetose@gmail.com](mailto:jafetose@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marvin-torres-sequeira/)
